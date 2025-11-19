@@ -1,0 +1,12 @@
+{
+  "What is your name?": "John Doe",
+  "What is your email address?": "johndoe@example.com",
+  "What is your phone number?": "123-456-7890",
+  "How would you rate our service?": "Excellent",
+  "Which of the following features do you use most?": ["Email", "Calendar"],
+  "Please select your preferred contact method": "Email",
+  "What is your favorite color?": "Blue",
+  "Would you recommend our product to others?": "Yes",
+  "Comments": "This is a great product!",
+  "default": "Default answer"
+}
